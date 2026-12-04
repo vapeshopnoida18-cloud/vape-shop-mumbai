@@ -2,8 +2,8 @@ $files = Get-ChildItem -Path "d:\brandmingo-work\vape shop mumbai\src" -Recurse 
 foreach ($file in $files) {
     $content = [System.IO.File]::ReadAllText($file.FullName)
     $newContent = $content `
-        -replace '918053117437', '917082674286' `
-        -replace '8053117437', '7082674286' `
+        -replace '918053117437', '919251097294' `
+        -replace '8053117437', '9251097294' `
         -replace '80531 17437', '70826 74286'
     if ($newContent -ne $content) {
         [System.IO.File]::WriteAllText($file.FullName, $newContent)
