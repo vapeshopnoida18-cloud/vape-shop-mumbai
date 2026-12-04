@@ -71,7 +71,7 @@ export default function ContactPage() {
         name: "Vape Shop Mumbai",
         image: "https://vapeshopsinmumbai.com/logo.png",
         url: "https://vapeshopsinmumbai.com",
-        telephone: "+919829593886",
+        telephone: "+9251097294",
         email: "vapeshopmumbai@gmail.com",
         priceRange: "₹₹",
         address: {

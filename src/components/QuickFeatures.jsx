@@ -9,7 +9,7 @@ import { FaWhatsapp } from "react-icons/fa";
 
 export default function QuickFeatures() {
   const displayPhone = "+91 92510 97294";
-  const whatsappUrl = `https://wa.me/919829593886?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
+  const whatsappUrl = `https://wa.me/9251097294?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
 
   const features = [
     {

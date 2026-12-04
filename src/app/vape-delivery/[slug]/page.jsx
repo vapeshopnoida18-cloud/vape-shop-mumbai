@@ -70,7 +70,7 @@ export default async function LocationPage({ params }) {
     name: `Vape Shop Mumbai – ${location.name}`,
     image: "https://vapeshopsinmumbai.com/herobanner/banner1.png",
     url: pageUrl,
-    telephone: "+919829593886",
+    telephone: "+9251097294",
     priceRange: "₹₹",
     currenciesAccepted: "INR",
     paymentAccepted:
