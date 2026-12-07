@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = "9251097294";
+export const WHATSAPP_NUMBER = "919546694590";
 
 export const products = [
   {

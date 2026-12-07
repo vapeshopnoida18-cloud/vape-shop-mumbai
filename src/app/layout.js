@@ -133,7 +133,7 @@ const globalSchema = {
         "https://vapeshopsinmumbai.com/herobanner/banner1.png",
         "https://vapeshopsinmumbai.com/logo.png",
       ],
-      telephone: "+9251097294",
+      telephone: "+919546694590",
       email: "vapeshopmumbai@gmail.com",
       priceRange: "₹₹",
       paymentAccepted:

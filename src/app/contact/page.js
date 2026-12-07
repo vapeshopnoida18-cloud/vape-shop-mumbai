@@ -3,7 +3,7 @@ import ContactClient from "./ContactClient";
 export const metadata = {
   title: "Contact Us | Vape Shop in Mumbai - Store Location & 24/7 Helpline",
   description:
-    "Contact Vape Shop in Mumbai. Visit our retail hub at Linking Road & Hill Road Hub, Bandra West, Mumbai 400050. WhatsApp/Call: +91 92510 97294 for 30-45 min free express delivery.",
+    "Contact Vape Shop in Mumbai. Visit our retail hub at Linking Road & Hill Road Hub, Bandra West, Mumbai 400050. WhatsApp/Call: +91 95466 94590 for 30-45 min free express delivery.",
   keywords: [
     "vape shop in mumbai",
     "contact vape shop mumbai",
@@ -22,7 +22,7 @@ export const metadata = {
     title:
       "Contact Us | Vape Shop in Mumbai - Express Delivery & Store Support",
     description:
-      "Get in touch with Vape Shop in Mumbai at Linking Road & Hill Road, Bandra West. Express 30-45 min vape delivery across all Mumbai locations. Call/WhatsApp: +91 92510 97294.",
+      "Get in touch with Vape Shop in Mumbai at Linking Road & Hill Road, Bandra West. Express 30-45 min vape delivery across all Mumbai locations. Call/WhatsApp: +91 95466 94590.",
     url: "https://vapeshopsinmumbai.com/contact",
     siteName: "Vape Shop in Mumbai",
     locale: "en_IN",
@@ -32,7 +32,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Contact Us | Vape Shop in Mumbai",
     description:
-      "Express 30-45 min vape delivery across Mumbai. Helpline: +91 92510 97294.",
+      "Express 30-45 min vape delivery across Mumbai. Helpline: +91 95466 94590.",
   },
 };
 
@@ -71,7 +71,7 @@ export default function ContactPage() {
         name: "Vape Shop Mumbai",
         image: "https://vapeshopsinmumbai.com/logo.png",
         url: "https://vapeshopsinmumbai.com",
-        telephone: "+9251097294",
+        telephone: "+919546694590",
         email: "vapeshopmumbai@gmail.com",
         priceRange: "₹₹",
         address: {
