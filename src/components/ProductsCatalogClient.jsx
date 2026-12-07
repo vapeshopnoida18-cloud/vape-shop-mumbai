@@ -41,7 +41,8 @@ export default function ProductsCatalogClient() {
   const { toggleWishlist, isInWishlist } = useWishlist();
   const searchParams = useSearchParams();
   const urlSearch = searchParams?.get("search") || "";
-  const [selectedCategory, setSelectedCategory] = useState("all");
+  const urlCategory = searchParams?.get("category") || "all";
+  const [selectedCategory, setSelectedCategory] = useState(urlCategory);
   const [selectedBrand, setSelectedBrand] = useState("all");
   const [sortBy, setSortBy] = useState("featured");
   const [isSortOpen, setIsSortOpen] = useState(false);
@@ -64,6 +65,10 @@ export default function ProductsCatalogClient() {
       setSearchQuery(urlSearch);
     }
   }, [urlSearch]);
+
+  useEffect(() => {
+    setSelectedCategory(urlCategory || "all");
+  }, [urlCategory]);
 
   // Handle click outside to close custom sort dropdown
   useEffect(() => {

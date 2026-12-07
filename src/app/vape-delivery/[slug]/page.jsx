@@ -22,7 +22,9 @@ export async function generateMetadata({ params }) {
   const pageUrl = `https://vapeshopsinmumbai.com/vape-delivery/${location.slug}`;
 
   return {
-    title: location.title,
+    title: {
+      absolute: location.title,
+    },
     description: location.metaDescription,
     keywords: location.keywords,
     alternates: {

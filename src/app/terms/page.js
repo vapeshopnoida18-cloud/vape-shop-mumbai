@@ -15,7 +15,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
 
 export const metadata = {
-  title: "Terms & Conditions | Vape Shop in Mumbai - Ordering & Delivery Policies",
+  title: "Terms & Conditions – Ordering & Delivery Policies",
   description:
     "Official Terms and Conditions for ordering vapes, pod kits, and e-liquids at Vape Shop in Mumbai. Details on 21+ age eligibility, 30-45 mins express dispatch, UPI, and return policy.",
   keywords: [

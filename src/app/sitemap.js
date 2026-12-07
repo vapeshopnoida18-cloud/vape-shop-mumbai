@@ -82,5 +82,31 @@ export default function sitemap() {
     priority: 0.9,
   }));
 
-  return [...staticRoutes, ...productRoutes, ...blogRoutes, ...locationRoutes];
+  // 5. Category Landing Pages
+  const categoryRoutes = ["disposable-vapes", "pod-kits", "nic-salts"].map((slug) => ({
+    url: `${baseUrl}/category/${slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.9,
+  }));
+
+  // 6. Brand Landing Pages
+  const brandSlugs = Array.from(
+    new Set(products.map((p) => p.brand.toLowerCase().trim().replace(/\s+/g, "-")))
+  );
+  const brandRoutes = brandSlugs.map((slug) => ({
+    url: `${baseUrl}/brand/${slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.85,
+  }));
+
+  return [
+    ...staticRoutes,
+    ...productRoutes,
+    ...blogRoutes,
+    ...locationRoutes,
+    ...categoryRoutes,
+    ...brandRoutes,
+  ];
 }

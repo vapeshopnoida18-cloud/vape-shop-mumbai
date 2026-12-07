@@ -16,7 +16,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
 
 export const metadata = {
-  title: "About Us | Vape Shop in Mumbai - Authentic Vapes & Express Delivery",
+  title: "About Us – Authentic Vapes & Express Delivery",
   description:
     "Learn about Vape Shop in Mumbai, operating from Linking Road & Hill Road Hub, Bandra West. Delivering 100% genuine disposable vapes, pod systems & nic salts with 30-45 mins doorstep express dispatch across Mumbai, Thane & Navi Mumbai.",
   keywords: [

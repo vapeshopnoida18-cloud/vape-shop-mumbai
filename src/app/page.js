@@ -3,12 +3,14 @@ import QuickFeatures from "@/components/QuickFeatures";
 import SeoIntro from "@/components/SeoIntro";
 import FeaturedProducts from "@/components/FeaturedProducts";
 import HomeReviews from "@/components/HomeReviews";
+import dynamic from "next/dynamic";
 import HomeBlogs from "@/components/HomeBlogs";
-import VideoShowcase from "@/components/VideoShowcase";
 import ServiceAreas from "@/components/ServiceAreas";
 import SeoLegalInfo from "@/components/SeoLegalInfo";
 import HomeFaq from "@/components/HomeFaq";
 import { products } from "@/data/products";
+
+const VideoShowcase = dynamic(() => import("@/components/VideoShowcase"));
 
 export const metadata = {
   title: {

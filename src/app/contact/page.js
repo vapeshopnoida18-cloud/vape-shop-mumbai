@@ -1,7 +1,7 @@
 import ContactClient from "./ContactClient";
 
 export const metadata = {
-  title: "Contact Us | Vape Shop in Mumbai - Store Location & 24/7 Helpline",
+  title: "Contact Us – Store Location & 24/7 Helpline",
   description:
     "Contact Vape Shop in Mumbai. Visit our retail hub at Linking Road & Hill Road Hub, Bandra West, Mumbai 400050. WhatsApp/Call: +91 95466 94590 for 30-45 min free express delivery.",
   keywords: [

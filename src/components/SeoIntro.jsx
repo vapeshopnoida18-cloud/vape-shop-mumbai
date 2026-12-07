@@ -7,10 +7,10 @@ export default function SeoIntro() {
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
 
   const trendingCategories = [
-    { name: "Disposable Vapes", count: "5000+ Puffs", href: "/products?category=disposable" },
-    { name: "Pod Systems & Kits", count: "Refillable", href: "/products?category=pods" },
-    { name: "Nic Salts & E-Liquids", count: "Top Flavors", href: "/products?category=eliquids" },
-    { name: "Replacement Coils", count: "Original", href: "/products?category=coils" },
+    { name: "Disposable Vapes", count: "5000+ Puffs", href: "/category/disposable-vapes" },
+    { name: "Pod Systems & Kits", count: "Refillable", href: "/category/pod-kits" },
+    { name: "Nic Salts & E-Liquids", count: "Top Flavors", href: "/category/nic-salts" },
+    { name: "All Vape Devices", count: "50+ Items", href: "/products" },
   ];
 
   const valueProps = [
@@ -87,7 +87,7 @@ export default function SeoIntro() {
 
             {/* Main H1 Heading for Top 1-2 Google Ranking */}
             <h1 className="text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-900 tracking-tight leading-[1.15]">
-              <span className="text-[#000b42] underline decoration-blue-300/70 decoration-4 underline-offset-4">Vape Shop Mumbai</span>: Buy Disposable Vape Online Mumbai | #1 Vape Shop in Mumbai
+              <span className="text-[#000b42] underline decoration-blue-300/70 decoration-4 underline-offset-4">Vape Shop Mumbai</span> – Authentic Vapes &amp; 30-Min Free Delivery
             </h1>
 
             {/* Keyword-Rich Content Tailored Exclusively for Mumbai */}

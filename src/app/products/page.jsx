@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import ProductsCatalogClient from "@/components/ProductsCatalogClient";
 
 export const metadata = {
-  title: "All Vape Devices & Disposables | Vape Shop in Mumbai",
+  title: "All Vape Devices & Disposables in Mumbai",
   description:
     "Explore authentic disposable vapes (up to 80,000 puffs), refillable pod kits & nic salts at Vape Shop in Mumbai. Free 30-45 min express delivery across Bandra, Andheri, Juhu, South Mumbai, Powai, Thane & MMR with instant UPI.",
   keywords: [
@@ -26,7 +26,7 @@ export const metadata = {
     canonical: "https://vapeshopsinmumbai.com/products",
   },
   openGraph: {
-    title: "All Vape Devices & Disposables | Vape Shop in Mumbai",
+    title: "All Vape Devices & Disposables in Mumbai",
     description:
       "Browse disposable vapes, refillable pod kits, coils & nic salts at Vape Shop in Mumbai. 100% authentic with free 30-45 mins express delivery across Mumbai & MMR.",
     url: "https://vapeshopsinmumbai.com/products",
@@ -36,7 +36,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "All Vape Devices & Disposables | Vape Shop in Mumbai",
+    title: "All Vape Devices & Disposables in Mumbai",
     description:
       "Buy 100% genuine disposable vapes & pod kits with free 30-45 mins express delivery in Mumbai.",
   },

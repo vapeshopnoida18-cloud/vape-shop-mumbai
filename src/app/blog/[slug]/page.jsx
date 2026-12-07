@@ -26,7 +26,7 @@ export async function generateMetadata({ params }) {
   const pageUrl = `https://vapeshopsinmumbai.com/blog/${blog.slug}`;
 
   return {
-    title: `${blog.title} | Vape Shop Mumbai`,
+    title: blog.title,
     description: blog.metaDescription,
     keywords: blog.keywords,
     alternates: {

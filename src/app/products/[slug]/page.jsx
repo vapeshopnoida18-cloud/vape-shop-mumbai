@@ -20,7 +20,7 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${product.name} | Vape Shop in Mumbai`,
+    title: `Buy ${product.name} in Mumbai`,
     description: `Buy original ${product.name} at Vape Shop in Mumbai with 30-45 mins free express delivery. 100% authentic with scratch QR verification, ${product.specs}, Instant UPI payment available across all Mumbai areas.`,
     keywords: [
       product.name,
@@ -201,7 +201,7 @@ export default async function ProductDetailPage({ params }) {
         "@type": "ListItem",
         position: 3,
         name: product.brand,
-        item: "https://vapeshopsinmumbai.com/products",
+        item: `https://vapeshopsinmumbai.com/brand/${product.brand.toLowerCase().replace(/\s+/g, "-")}`,
       },
       {
         "@type": "ListItem",
@@ -213,7 +213,7 @@ export default async function ProductDetailPage({ params }) {
   };
 
   return (
-    <main>
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
@@ -229,6 +229,6 @@ export default async function ProductDetailPage({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <ProductDetailClient product={product} relatedProducts={relatedProducts} />
-    </main>
+    </>
   );
 }

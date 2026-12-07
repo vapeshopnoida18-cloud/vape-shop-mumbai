@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
@@ -155,27 +156,27 @@ export default function HeroSlider() {
               >
                 {/* Desktop & Laptop Banner */}
                 <div className="hidden md:block relative w-full aspect-[1600/658]">
-                  <img
+                  <Image
                     src={banner.desktopSrc}
                     alt={banner.alt}
                     width={1600}
                     height={658}
+                    priority={index === 1}
+                    sizes="(max-width: 768px) 100vw, 1400px"
                     className="w-full h-full object-cover object-center"
-                    loading={index === 1 ? "eager" : "lazy"}
-                    fetchPriority={index === 1 ? "high" : "auto"}
                   />
                 </div>
 
                 {/* Mobile & Tablet Banner */}
                 <div className="block md:hidden relative w-full aspect-[640/835]">
-                  <img
+                  <Image
                     src={banner.mobileSrc}
                     alt={banner.alt}
                     width={640}
                     height={835}
+                    priority={index === 1}
+                    sizes="100vw"
                     className="w-full h-full object-cover object-center"
-                    loading={index === 1 ? "eager" : "lazy"}
-                    fetchPriority={index === 1 ? "high" : "auto"}
                   />
                 </div>
               </Link>

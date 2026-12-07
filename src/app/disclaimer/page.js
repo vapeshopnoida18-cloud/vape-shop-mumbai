@@ -13,7 +13,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { WHATSAPP_NUMBER } from "@/data/products";
 
 export const metadata = {
-  title: "Disclaimer & Legal Notice | Vape Shop in Mumbai - Statutory Health Warning",
+  title: "Disclaimer & Legal Notice – Statutory Health Warning",
   description:
     "Official Disclaimer and Statutory Health Notice for Vape Shop in Mumbai. Important nicotine health warnings, PECA Act 2019 legal information, and adult consumer guidance.",
   keywords: [

@@ -6,7 +6,7 @@ import { blogs } from "@/data/blogs";
 import { WHATSAPP_NUMBER } from "@/data/products";
 
 export const metadata = {
-  title: "Vape Guides, Buying Insights & Reviews | Vape Shop Mumbai",
+  title: "Vape Guides, Buying Insights & Reviews",
   description:
     "Explore authentic vape guides, 2026 disposable rankings, scratch QR code verification tutorials, and 30-min Mumbai delivery insights from Vape Shop Mumbai.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata = {
     canonical: "https://vapeshopsinmumbai.com/blog",
   },
   openGraph: {
-    title: "Vape Guides, Buying Insights & Reviews | Vape Shop Mumbai",
+    title: "Vape Guides, Buying Insights & Reviews",
     description:
       "Expert vape guides, authentic scratch QR verification steps, and 30-min Mumbai delivery tutorials.",
     url: "https://vapeshopsinmumbai.com/blog",
