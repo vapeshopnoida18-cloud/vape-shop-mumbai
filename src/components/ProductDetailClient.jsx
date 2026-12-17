@@ -5,7 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
-import { WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
+import { getProductUrl } from "@/data/products";
 import {
   FiHeart,
   FiMinus,
@@ -29,6 +30,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function ProductDetailClient({ product, relatedProducts = [] }) {
+  const { whatsappNumber, displayPhone } = useSiteContact();
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
   const [quantity, setQuantity] = useState(1);
@@ -56,7 +58,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
   const totalPrice = product.price * quantity;
   const productPageUrl = getProductUrl(product.slug);
   const whatsappMessage = `Hi *Vape Shop Mumbai*, I want to order:\n\n*Product:* ${product.name}\n*Quantity:* ${quantity}\n*Total Price:* ₹${totalPrice.toLocaleString("en-IN")}\n🔗 *Product Link:* ${productPageUrl}\n\n📍 *Delivery Area:* [Please enter your Mumbai Area]\n🚚 *Delivery:* FREE 30-45 Mins Express in Mumbai & MMR\n💳 *Payment:* Instant UPI (Google Pay / PhonePe / Paytm)\n\nPlease confirm fast delivery & availability.`;
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
   const toggleFaq = (idx) => {
     setOpenFaqIndex(openFaqIndex === idx ? null : idx);
@@ -306,7 +308,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
                 className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#25D366] text-white text-xs sm:text-sm font-bold shadow-md shadow-emerald-500/20 hover:bg-[#1faa4b] active:scale-[0.99] transition-all"
               >
                 <FaWhatsapp className="w-4 h-4" />
-                <span>Buy Now via WhatsApp (+91 95466 94590)</span>
+                <span>Buy Now via WhatsApp (<span data-phone>{displayPhone}</span>)</span>
               </a>
             </div>
 
@@ -664,7 +666,7 @@ export default function ProductDetailClient({ product, relatedProducts = [] }) {
             {relatedProducts.map((rel) => {
               const qty = relatedQuantities[rel.id] || 1;
               const isFavorited = isInWishlist(rel.id);
-              const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+              const directWhatsAppUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
                 `Hi *Vape Shop Mumbai*, I want to order:\n\n*Product:* ${rel.name}\n*Price:* ₹${rel.price.toLocaleString("en-IN")}\n*Quantity:* ${qty}\n🔗 *Product Link:* ${getProductUrl(rel.slug)}\n\nPlease confirm fast free 30-45 mins express delivery in Mumbai.`
               )}`;
 

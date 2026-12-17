@@ -973,6 +973,915 @@ export const locations = [
       },
     ],
   },
+  {
+    slug: "worli-sea-face-mumbai",
+    name: "Worli & Worli Sea Face, Mumbai",
+    title: "Vape Shop in Worli Sea Face Mumbai | 25 Min Free Delivery",
+    h1: "Vape Shop in Worli & Worli Sea Face Mumbai – Express Delivery",
+    metaDescription:
+      "Order authentic disposable vapes, pod kits & IQOS TEREA in Worli & Worli Sea Face Mumbai. Free 25-35 min doorstep delivery with Instant UPI.",
+    keywords: [
+      "vape shop in worli mumbai",
+      "vape delivery worli sea face",
+      "vape shop near worli",
+      "buy vape online worli mumbai",
+      "iqos terea worli mumbai",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Worli Sea Face, Bandra-Worli Sea Link & Four Seasons Belt",
+    landmarks: [
+      "Worli Sea Face Promenade",
+      "Bandra-Worli Sea Link",
+      "Four Seasons Hotel Worli",
+      "Nehru Science Centre",
+      "Atria Mall Worli",
+    ],
+    intro:
+      "Worli & Worli Sea Face connect South Mumbai to Bandra via the Sea Link. Our riders deliver 100% factory-sealed disposable vapes, pod systems, and IQOS TEREA sticks across Worli Sea Face, Annie Besant Road, and luxury high-rises in 25 to 35 minutes.",
+    faqs: [
+      {
+        q: "How fast is vape delivery in Worli Sea Face Mumbai?",
+        a: "Orders to Worli Sea Face, Atria Mall, and Annie Besant Road arrive in 25 to 35 minutes with Free Express Shipping.",
+      },
+      {
+        q: "Can I pay via UPI on delivery in Worli?",
+        a: "Yes, Google Pay, PhonePe, Paytm, and BHIM UPI are accepted.",
+      },
+    ],
+  },
+  {
+    slug: "cuffe-parade-mumbai",
+    name: "Cuffe Parade, South Mumbai",
+    title: "Vape Shop in Cuffe Parade Mumbai | 30 Min Free Delivery",
+    h1: "Vape Shop in Cuffe Parade South Mumbai – Express Delivery",
+    metaDescription:
+      "Trusted vape shop in Cuffe Parade South Mumbai. Shop 100% genuine ELFBAR, IGET, Geek Bar & IQOS TEREA with 30-40 min discreet delivery.",
+    keywords: [
+      "vape shop in cuffe parade mumbai",
+      "vape delivery cuffe parade",
+      "smoke shop near cuffe parade",
+      "buy vape cuffe parade south mumbai",
+    ],
+    deliveryTime: "30-40 Mins",
+    subtext: "World Trade Centre, Maker Towers & President Hotel Area",
+    landmarks: [
+      "World Trade Centre Mumbai",
+      "Maker Towers Cuffe Parade",
+      "Taj President (Vivanta)",
+      "GD Somani Marg",
+      "Badhwar Park",
+    ],
+    intro:
+      "Cuffe Parade is one of South Mumbai's most prominent residential and business districts. We deliver 100% authentic, scratch-QR verified vapes and IQOS TEREA cartons to Maker Towers, Jolly Maker Apartments, and WTC offices in 30 to 40 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver discreetly to Maker Towers and Cuffe Parade societies?",
+        a: "Yes, all orders arrive in plain, unmarked tamper-evident parcels within 30–40 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "nariman-point-mumbai",
+    name: "Nariman Point, South Mumbai",
+    title: "Vape Shop in Nariman Point Mumbai | 30 Min Office Delivery",
+    h1: "Vape Shop in Nariman Point Mumbai – Fast Corporate & Home Delivery",
+    metaDescription:
+      "Buy genuine disposable vapes & IQOS TEREA in Nariman Point Mumbai. 30-min discreet delivery to Maker Chambers, Trident & NCPA.",
+    keywords: [
+      "vape shop in nariman point mumbai",
+      "vape delivery nariman point",
+      "vape near trident nariman point",
+      "buy disposable vape nariman point",
+    ],
+    deliveryTime: "30-35 Mins",
+    subtext: "Maker Chambers, Trident Hotel, Oberoi & NCPA Belt",
+    landmarks: [
+      "Trident & Oberoi Nariman Point",
+      "NCPA Mumbai",
+      "Maker Chambers",
+      "Express Towers",
+      "Air India Building",
+    ],
+    intro:
+      "Serving corporate professionals and residents across Nariman Point, our express courier fleet delivers sealed ELFBAR, IGET, Lost Mary, and IQOS ILUMA kits to Maker Chambers, Express Towers, and NCPA within 30 to 35 minutes.",
+    faqs: [
+      {
+        q: "How fast is delivery to Nariman Point offices?",
+        a: "We dispatch within 10 minutes and deliver to Nariman Point in 30 to 35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "tardeo-mahalaxmi-mumbai",
+    name: "Tardeo, Breach Candy & Mahalaxmi",
+    title: "Vape Shop in Tardeo, Breach Candy & Mahalaxmi Mumbai",
+    h1: "Vape Shop in Tardeo, Breach Candy & Mahalaxmi – 30 Min Delivery",
+    metaDescription:
+      "Order original vapes in Tardeo, Breach Candy, Pedder Road & Mahalaxmi Mumbai. Free 30-min discreet delivery with scratch QR verification.",
+    keywords: [
+      "vape shop in tardeo mumbai",
+      "vape shop breach candy",
+      "vape delivery mahalaxmi mumbai",
+      "vape shop pedder road mumbai",
+    ],
+    deliveryTime: "30 Mins",
+    subtext: "Breach Candy, Pedder Road, Haji Ali & Mahalaxmi Racecourse",
+    landmarks: [
+      "Breach Candy Hospital Belt",
+      "Mahalaxmi Racecourse",
+      "Haji Ali Junction",
+      "Pedder Road",
+      "Imperial Towers Tardeo",
+    ],
+    intro:
+      "Covering Tardeo, Breach Candy, Pedder Road, and Mahalaxmi, Vape Shop Mumbai delivers factory-sealed disposable vapes, pod kits, and IQOS TEREA sticks straight to your residence in 30 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to Breach Candy and Pedder Road?",
+        a: "Yes, our South-Central riders cover Breach Candy, Pedder Road, Tardeo, and Mahalaxmi in 30 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "prabhadevi-mumbai",
+    name: "Prabhadevi, Mumbai",
+    title: "Vape Shop in Prabhadevi Mumbai | 25 Min Express Delivery",
+    h1: "Vape Shop in Prabhadevi Mumbai – Fast Doorstep Delivery",
+    metaDescription:
+      "Buy authentic vapes & nic salts in Prabhadevi Mumbai. Free 25-35 min delivery near Siddhivinayak, Century Bazaar & Dadar West.",
+    keywords: [
+      "vape shop in prabhadevi mumbai",
+      "vape delivery prabhadevi",
+      "smoke shop near prabhadevi",
+      "buy vape prabhadevi mumbai",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Siddhivinayak, Century Bazaar & New Prabhadevi Road",
+    landmarks: [
+      "Siddhivinayak Temple Road",
+      "Century Bazaar",
+      "BeauMonde Towers",
+      "Ravindra Natya Mandir",
+    ],
+    intro:
+      "Located right between Dadar and Worli, Prabhadevi enjoys 25 to 35-minute express delivery of 100% genuine ELFBAR, IGET, Geek Bar, and IQOS products from Vape Shop Mumbai.",
+    faqs: [
+      {
+        q: "Is delivery free in Prabhadevi?",
+        a: "Yes, express delivery in Prabhadevi is 100% free with Instant UPI payment.",
+      },
+    ],
+  },
+  {
+    slug: "matunga-sion-mumbai",
+    name: "Matunga & Sion, Mumbai",
+    title: "Vape Shop in Matunga & Sion Mumbai | 30 Min Free Delivery",
+    h1: "Vape Shop in Matunga, King's Circle & Sion – Express Delivery",
+    metaDescription:
+      "Authentic vape shop in Matunga & Sion Mumbai. Order ELFBAR, IGET, Yuoto & pod kits with 30-min free doorstep delivery & Instant UPI.",
+    keywords: [
+      "vape shop in matunga mumbai",
+      "vape shop in sion mumbai",
+      "vape delivery kings circle",
+      "buy vape online matunga",
+    ],
+    deliveryTime: "30-35 Mins",
+    subtext: "Matunga East/West, King's Circle, Five Gardens & Sion",
+    landmarks: [
+      "Five Gardens Matunga",
+      "King's Circle (Maheshwari Udyan)",
+      "Sion Circle",
+      "Ruia & Podar College Belt",
+    ],
+    intro:
+      "Our Central Mumbai fleet covers Matunga East, Matunga West, King's Circle, Five Gardens, and Sion with 30 to 35-minute discreet delivery of 100% genuine vaping devices.",
+    faqs: [
+      {
+        q: "How fast is delivery to Matunga and Sion?",
+        a: "Orders reach Matunga, Five Gardens, and Sion within 30 to 35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "wadala-parel-mumbai",
+    name: "Wadala & Parel, Mumbai",
+    title: "Vape Shop in Wadala & Parel Mumbai | 30 Min Free Delivery",
+    h1: "Vape Shop in Wadala & Parel Mumbai – 30 Min Express Delivery",
+    metaDescription:
+      "Order genuine disposable vapes & pod kits in Wadala, Bhakti Park & Parel Mumbai. 30-min free delivery with scratch QR verification.",
+    keywords: [
+      "vape shop in wadala mumbai",
+      "vape shop in parel mumbai",
+      "vape delivery bhakti park wadala",
+      "buy vape wadala east",
+    ],
+    deliveryTime: "30-35 Mins",
+    subtext: "Wadala Truck Terminal, Bhakti Park, IMAX & Parel",
+    landmarks: [
+      "Bhakti Park Wadala",
+      "Wadala IMAX Dome",
+      "Parel TT",
+      "Lodha New Cuffe Parade",
+    ],
+    intro:
+      "Serving Lodha New Cuffe Parade, Bhakti Park, Wadala, and Parel, we deliver 100% authentic factory-sealed vapes and IQOS TEREA sticks in 30 to 35 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to Lodha New Cuffe Parade & Bhakti Park?",
+        a: "Yes, we offer 30-minute free delivery to all Wadala and Parel residential towers.",
+      },
+    ],
+  },
+  {
+    slug: "byculla-mazgaon-mumbai",
+    name: "Byculla, Mazgaon & Grant Road",
+    title: "Vape Shop in Byculla, Mazgaon & Grant Road Mumbai",
+    h1: "Vape Shop in Byculla, Mazgaon & Grant Road – 30 Min Delivery",
+    metaDescription:
+      "Trusted vape delivery in Byculla, Mazgaon, Mumbai Central & Grant Road. 100% authentic ELFBAR, IGET & Geek Bar with free express shipping.",
+    keywords: [
+      "vape shop in byculla mumbai",
+      "vape shop grant road mumbai",
+      "vape delivery mumbai central",
+      "vape shop mazgaon",
+    ],
+    deliveryTime: "30-40 Mins",
+    subtext: "Byculla, Mumbai Central, Grant Road & Mazgaon",
+    landmarks: [
+      "Byculla Station Belt",
+      "Mumbai Central Station",
+      "Grant Road",
+      "Rani Baug (Veermata Jijabai Bhosale)",
+    ],
+    intro:
+      "Covering Byculla, Mazgaon, Mumbai Central, and Grant Road, Vape Shop Mumbai delivers genuine scratch-verified vapes and e-liquids within 30 to 40 minutes.",
+    faqs: [
+      {
+        q: "How do I order in Byculla or Mumbai Central?",
+        a: "Order directly via WhatsApp (+91 95466 94590) for 30–40 min doorstep delivery.",
+      },
+    ],
+  },
+  {
+    slug: "vile-parle-mumbai",
+    name: "Vile Parle East & West, Mumbai",
+    title: "Vape Shop in Vile Parle Mumbai | 25 Min Airport Hub Delivery",
+    h1: "Vape Shop in Vile Parle East & West Mumbai – 25 Min Delivery",
+    metaDescription:
+      "Buy authentic disposable vapes near Vile Parle & Mumbai Airport (T1/T2). 25-min free express delivery across Vile Parle East & West.",
+    keywords: [
+      "vape shop in vile parle mumbai",
+      "vape shop near mumbai airport",
+      "vape delivery vile parle west",
+      "vape store vile parle east",
+    ],
+    deliveryTime: "25-30 Mins",
+    subtext: "Vile Parle East, Vile Parle West, Mithibai & Airport Belt",
+    landmarks: [
+      "Mithibai & NMIMS Campus",
+      "Sahara Star / T1 Airport",
+      "Vile Parle Station",
+      "Juhu-Parle Link Road",
+    ],
+    intro:
+      "Positioned right next to our Bandra-Juhu-Andheri corridor, Vile Parle East & West receive ultra-fast 25 to 30-minute delivery of original ELFBAR, IGET, and IQOS devices.",
+    faqs: [
+      {
+        q: "Do you deliver near Mumbai Airport & Vile Parle hotels?",
+        a: "Yes, we deliver to Vile Parle East/West and airport hotels in 25 to 30 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "lokhandwala-oshiwara-mumbai",
+    name: "Lokhandwala & Oshiwara, Andheri West",
+    title: "Vape Shop in Lokhandwala & Oshiwara Mumbai | 25 Min Delivery",
+    h1: "Vape Shop in Lokhandwala & Oshiwara (Andheri West) – 25 Min Delivery",
+    metaDescription:
+      "Mumbai's #1 vape shop for Lokhandwala Complex, Oshiwara & Infiniti Mall Andheri West. 100% genuine vapes delivered in 25 mins.",
+    keywords: [
+      "vape shop in lokhandwala mumbai",
+      "vape shop oshiwara andheri west",
+      "vape delivery lokhandwala complex",
+      "buy vape infiniti mall andheri",
+    ],
+    deliveryTime: "20-30 Mins",
+    subtext: "Lokhandwala Back Road, Oshiwara & Infiniti Mall",
+    landmarks: [
+      "Lokhandwala Complex Market",
+      "Infiniti Mall Andheri West",
+      "Citi Mall Oshiwara",
+      "Yamuna Nagar & Shastri Nagar",
+    ],
+    intro:
+      "Lokhandwala Complex and Oshiwara are among our highest-frequency express zones. Order authentic ELFBAR, IGET Move, Geek Bar, and IQOS TEREA with 20 to 30-minute doorstep delivery.",
+    faqs: [
+      {
+        q: "How fast is delivery to Lokhandwala Back Road and Oshiwara?",
+        a: "Our Andheri West riders deliver to Lokhandwala and Oshiwara in 20 to 30 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "marol-sakinaka-mumbai",
+    name: "Marol, Saki Naka & Chandivali",
+    title: "Vape Shop in Marol, Saki Naka & Chandivali Mumbai",
+    h1: "Vape Shop in Marol, Saki Naka & Chandivali – 30 Min Delivery",
+    metaDescription:
+      "Order original vapes in Marol, Saki Naka, Chandivali & T2 Airport Mumbai. Free 30-min express delivery with Instant UPI.",
+    keywords: [
+      "vape shop in marol mumbai",
+      "vape shop sakinaka mumbai",
+      "vape delivery chandivali",
+      "vape near mumbai t2 airport",
+    ],
+    deliveryTime: "30-35 Mins",
+    subtext: "Marol Naka, Saki Naka Metro, Chandivali & T2 Airport",
+    landmarks: [
+      "Marol Naka Metro",
+      "Saki Naka Junction",
+      "Nahar Amrit Shakti Chandivali",
+      "Chhatrapati Shivaji T2 Airport",
+    ],
+    intro:
+      "Serving Marol, Saki Naka, Chandivali (Nahar Amrit Shakti), and the T2 International Airport corridor with 30 to 35-minute discreet delivery of verified authentic vapes.",
+    faqs: [
+      {
+        q: "Do you deliver to Chandivali and Marol Metro?",
+        a: "Yes, we deliver to all societies and hotels in Marol, Saki Naka, and Chandivali in 30–35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "kurla-vidyavihar-mumbai",
+    name: "Kurla & Vidyavihar, Mumbai",
+    title: "Vape Shop in Kurla & Vidyavihar Mumbai | 30 Min Delivery",
+    h1: "Vape Shop in Kurla & Vidyavihar (Phoenix Marketcity) – Delivery",
+    metaDescription:
+      "Buy authentic disposable vapes & pod kits in Kurla West, Phoenix Marketcity & Vidyavihar Mumbai. 30-min free express delivery.",
+    keywords: [
+      "vape shop in kurla mumbai",
+      "vape shop near phoenix marketcity kurla",
+      "vape delivery vidyavihar",
+      "buy vape kurla west",
+    ],
+    deliveryTime: "30-35 Mins",
+    subtext: "Phoenix Marketcity, Kohinoor City & Vidyavihar Belt",
+    landmarks: [
+      "Phoenix Marketcity Kurla",
+      "Kohinoor City",
+      "Vidyavihar Station",
+      "LBS Marg Kurla",
+    ],
+    intro:
+      "Located right next to BKC, Kurla and Vidyavihar receive fast 30 to 35-minute delivery of 100% genuine ELFBAR, IGET, Lost Mary, and SMOK devices.",
+    faqs: [
+      {
+        q: "Do you deliver near Phoenix Marketcity Kurla?",
+        a: "Yes, delivery to Phoenix Marketcity, Kohinoor City, and Vidyavihar takes 30–35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "vikhroli-kanjurmarg-mumbai",
+    name: "Vikhroli & Kanjurmarg, Mumbai",
+    title: "Vape Shop in Vikhroli & Kanjurmarg Mumbai | 35 Min Delivery",
+    h1: "Vape Shop in Vikhroli & Kanjurmarg Mumbai – Express Delivery",
+    metaDescription:
+      "Order genuine vapes in Vikhroli, Godrej One & Kanjurmarg Mumbai. 35-min free express doorstep delivery with Instant UPI.",
+    keywords: [
+      "vape shop in vikhroli mumbai",
+      "vape shop kanjurmarg mumbai",
+      "vape delivery godrej vikhroli",
+      "buy vape eastern express highway",
+    ],
+    deliveryTime: "30-40 Mins",
+    subtext: "Vikhroli West/East, Godrej One & Kanjurmarg JVLR",
+    landmarks: [
+      "Godrej One / The Trees Vikhroli",
+      "R City Mall Belt",
+      "Kanjurmarg Station",
+      "JVLR Junction",
+    ],
+    intro:
+      "Connecting Powai and the Eastern Express Highway, Vikhroli and Kanjurmarg get reliable 30 to 40-minute delivery of factory-sealed vapes and nic salts.",
+    faqs: [
+      {
+        q: "Is delivery available to Godrej The Trees Vikhroli?",
+        a: "Yes, we deliver across Vikhroli East/West and Kanjurmarg in 30–40 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "bhandup-nahur-mumbai",
+    name: "Bhandup & Nahur, Mumbai",
+    title: "Vape Shop in Bhandup & Nahur Mumbai | 35 Min Free Delivery",
+    h1: "Vape Shop in Bhandup & Nahur Mumbai – Express Delivery",
+    metaDescription:
+      "Buy 100% authentic disposable vapes & pod kits in Bhandup & Nahur Mumbai. 35-min free delivery with scratch QR verification.",
+    keywords: [
+      "vape shop in bhandup mumbai",
+      "vape shop nahur mumbai",
+      "vape delivery neptune magnet mall",
+      "buy vape online bhandup",
+    ],
+    deliveryTime: "35-45 Mins",
+    subtext: "Bhandup West/East, LBS Marg & Nahur",
+    landmarks: [
+      "Neptune Magnet Mall",
+      "Bhandup Station",
+      "Nahur East/West",
+      "Dreams Mall Bhandup",
+    ],
+    intro:
+      "Serving Bhandup West, Bhandup East, and Nahur along LBS Marg, Vape Shop Mumbai ensures 35 to 45-minute delivery of authentic, factory-sealed vaping devices.",
+    faqs: [
+      {
+        q: "How fast is delivery in Bhandup and Nahur?",
+        a: "Orders reach Bhandup and Nahur within 35 to 45 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "mira-road-bhayandar-mumbai",
+    name: "Mira Road & Bhayandar, MMR",
+    title: "Vape Shop in Mira Road & Bhayandar | 40 Min Free Delivery",
+    h1: "Vape Shop in Mira Road & Bhayandar – Express Doorstep Delivery",
+    metaDescription:
+      "Authentic vape shop in Mira Road & Bhayandar. Order ELFBAR, IGET, Geek Bar & Yuoto with 40-min free delivery & Instant UPI.",
+    keywords: [
+      "vape shop in mira road",
+      "vape shop bhayandar",
+      "vape delivery mira road east",
+      "buy vape online mira bhayandar",
+    ],
+    deliveryTime: "40-45 Mins",
+    subtext: "Mira Road East, Kanakia, Shivar Garden & Bhayandar",
+    landmarks: [
+      "Maxus Mall Bhayandar",
+      "Thakur Mall Mira Road",
+      "Shivar Garden",
+      "Kanakia Beverly Park",
+    ],
+    intro:
+      "Extending our Western Suburbs express route beyond Borivali, we deliver 100% original disposable vapes and pod kits across Mira Road East and Bhayandar in 40 to 45 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to Mira Road and Bhayandar?",
+        a: "Yes, our Western MMR riders deliver to Mira Road and Bhayandar within 40–45 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "nerul-seawoods-navi-mumbai",
+    name: "Nerul & Seawoods, Navi Mumbai",
+    title: "Vape Shop in Nerul & Seawoods Navi Mumbai | 35 Min Delivery",
+    h1: "Vape Shop in Nerul, Seawoods & Palm Beach Road – Delivery",
+    metaDescription:
+      "Order genuine disposable vapes & IQOS in Nerul, Seawoods Grand Central & Palm Beach Road Navi Mumbai. 35-45 min free delivery.",
+    keywords: [
+      "vape shop in nerul navi mumbai",
+      "vape shop seawoods grand central",
+      "vape delivery palm beach road",
+      "buy vape nerul navi mumbai",
+    ],
+    deliveryTime: "35-45 Mins",
+    subtext: "Seawoods Grand Central, Palm Beach Road & Nerul East/West",
+    landmarks: [
+      "Nexus Seawoods Grand Central",
+      "Palm Beach Road",
+      "DY Patil Stadium Nerul",
+      "Nerul Station",
+    ],
+    intro:
+      "Covering Nerul, Seawoods Grand Central, and Palm Beach Road, Vape Shop Mumbai delivers 100% genuine ELFBAR, IGET, and IQOS devices in 35 to 45 minutes.",
+    faqs: [
+      {
+        q: "Is delivery available to Seawoods and Palm Beach Road?",
+        a: "Yes, we deliver to Seawoods, Nerul, and Palm Beach Road within 35 to 45 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "airoli-koparkhairane-navi-mumbai",
+    name: "Airoli & Kopar Khairane, Navi Mumbai",
+    title: "Vape Shop in Airoli & Kopar Khairane Navi Mumbai | Delivery",
+    h1: "Vape Shop in Airoli, Ghansoli & Kopar Khairane – Delivery",
+    metaDescription:
+      "Buy authentic vapes in Airoli, Mindspace, Ghansoli & Kopar Khairane Navi Mumbai. Free 35-45 min delivery with Instant UPI.",
+    keywords: [
+      "vape shop in airoli navi mumbai",
+      "vape shop kopar khairane",
+      "vape delivery ghansoli",
+      "buy vape mindspace airoli",
+    ],
+    deliveryTime: "35-45 Mins",
+    subtext: "Airoli Mindspace, Ghansoli, Kopar Khairane & Thane-Belapur Road",
+    landmarks: [
+      "Mindspace Airoli",
+      "Reliance Corporate Park Ghansoli",
+      "Kopar Khairane Sector 15",
+      "Airoli Knowledge Park",
+    ],
+    intro:
+      "Serving IT parks and residential sectors across Airoli, Ghansoli, and Kopar Khairane, our Navi Mumbai riders deliver authentic scratch-verified vapes in 35 to 45 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to Mindspace Airoli and Ghansoli?",
+        a: "Yes, we deliver to Airoli, Ghansoli, and Kopar Khairane in 35 to 45 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "panvel-kamothe-navi-mumbai",
+    name: "Panvel & Kamothe, Navi Mumbai",
+    title: "Vape Shop in Panvel & Kamothe Navi Mumbai | Express Delivery",
+    h1: "Vape Shop in Panvel, Kamothe & Kalamboli – Express Delivery",
+    metaDescription:
+      "Trusted vape shop in Panvel, New Panvel, Kamothe & Kalamboli Navi Mumbai. 100% genuine disposable vapes & pod kits delivered fast.",
+    keywords: [
+      "vape shop in panvel",
+      "vape shop kamothe navi mumbai",
+      "vape delivery new panvel",
+      "buy vape online panvel",
+    ],
+    deliveryTime: "40-50 Mins",
+    subtext: "New Panvel, Orion Mall, Kamothe & Kalamboli",
+    landmarks: [
+      "Orion Mall Panvel",
+      "Panvel Railway Terminus",
+      "Kamothe Sector 19",
+      "Kalamboli Circle",
+    ],
+    intro:
+      "Extending across New Panvel, Kamothe, and Kalamboli, Vape Shop Mumbai delivers 100% authentic factory-sealed vapes, nic salts, and pod systems with Instant UPI.",
+    faqs: [
+      {
+        q: "Do you deliver to New Panvel and Kamothe?",
+        a: "Yes, our Navi Mumbai express fleet delivers to Panvel, Kamothe, and Kalamboli in 40 to 50 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "jogeshwari-mumbai",
+    name: "Jogeshwari East & West, Mumbai",
+    title: "Vape Shop in Jogeshwari Mumbai | 25 Min Free Delivery",
+    h1: "Vape Shop in Jogeshwari East & West Mumbai – Express Delivery",
+    metaDescription:
+      "Order 100% genuine disposable vapes, pod kits & IQOS TEREA in Jogeshwari East & West Mumbai. 25-35 min free delivery near JVLR & SV Road.",
+    keywords: [
+      "vape shop in jogeshwari mumbai",
+      "vape delivery jogeshwari west",
+      "vape shop jogeshwari east jvlr",
+      "buy vape online jogeshwari",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Jogeshwari West, JVLR, Meghwadi & SV Road",
+    landmarks: [
+      "Jogeshwari Station",
+      "JVLR Western Express Junction",
+      "Oshiwara Metro Belt",
+      "SV Road Jogeshwari West",
+    ],
+    intro:
+      "Positioned right between Andheri and Goregaon, Jogeshwari East & West receive 25 to 35-minute express delivery of factory-sealed ELFBAR, IGET, Geek Bar, and IQOS devices with Instant UPI.",
+    faqs: [
+      {
+        q: "How fast is vape delivery in Jogeshwari East and West?",
+        a: "Our Western Suburbs riders deliver across Jogeshwari West, JVLR, and Jogeshwari East in 25 to 35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "dahisar-mumbai",
+    name: "Dahisar East & West, Mumbai",
+    title: "Vape Shop in Dahisar Mumbai | 35 Min Free Express Delivery",
+    h1: "Vape Shop in Dahisar East & West Mumbai – Doorstep Delivery",
+    metaDescription:
+      "Buy authentic disposable vapes & pod kits in Dahisar East & West Mumbai. Free 35-45 min express delivery with scratch QR verification.",
+    keywords: [
+      "vape shop in dahisar mumbai",
+      "vape delivery dahisar west",
+      "vape shop dahisar east",
+      "buy vape online dahisar",
+    ],
+    deliveryTime: "35-40 Mins",
+    subtext: "Dahisar West, Link Road, IC Colony & Dahisar East",
+    landmarks: [
+      "Dahisar Check Naka",
+      "IC Colony Borivali-Dahisar",
+      "Dahisar Metro Station",
+      "SV Road Dahisar",
+    ],
+    intro:
+      "Covering Dahisar East, Dahisar West, and Link Road, Vape Shop Mumbai delivers 100% genuine ELFBAR, IGET, and Lost Mary vapes in 35 to 40 minutes in discreet packaging.",
+    faqs: [
+      {
+        q: "Do you deliver to Dahisar West and Dahisar East?",
+        a: "Yes, we cover all societies in Dahisar East & West within 35 to 40 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "vasai-virar-mumbai",
+    name: "Vasai & Virar, MMR Mumbai",
+    title: "Vape Shop in Vasai & Virar | Fast MMR Express Delivery",
+    h1: "Vape Shop in Vasai & Virar – 100% Authentic Vapes Delivery",
+    metaDescription:
+      "Order genuine disposable vapes, pod systems & nic salts in Vasai West, Vasai East & Virar. Discreet express delivery with Instant UPI.",
+    keywords: [
+      "vape shop in vasai",
+      "vape shop in virar",
+      "vape delivery vasai west",
+      "buy vape online virar west",
+    ],
+    deliveryTime: "45-60 Mins",
+    subtext: "Vasai West, Evershine City, Virar West & Global City",
+    landmarks: [
+      "Vasai Road Station",
+      "Evershine City Vasai East",
+      "Global City Virar West",
+      "Capital Mall Vasai",
+    ],
+    intro:
+      "Serving Vasai West, Vasai East, and Virar, our extended MMR dispatch fleet delivers factory-sealed ELFBAR, IGET, and Geek Bar vapes with scratch QR verification.",
+    faqs: [
+      {
+        q: "Is delivery available in Vasai and Virar?",
+        a: "Yes, we deliver across Vasai West, Evershine City, and Virar West with Instant UPI payment.",
+      },
+    ],
+  },
+  {
+    slug: "kalyan-dombivli-mumbai",
+    name: "Kalyan & Dombivli, MMR",
+    title: "Vape Shop in Kalyan & Dombivli | Express MMR Delivery",
+    h1: "Vape Shop in Kalyan & Dombivli – Authentic Vapes Delivery",
+    metaDescription:
+      "Buy 100% original disposable vapes & pod kits in Kalyan West, Khadakpada, Palava & Dombivli. Fast discreet delivery with Instant UPI.",
+    keywords: [
+      "vape shop in kalyan",
+      "vape shop in dombivli",
+      "vape delivery khadakpada kalyan",
+      "vape shop palava city dombivli",
+    ],
+    deliveryTime: "45-60 Mins",
+    subtext: "Khadakpada, Kalyan West, Dombivli East & Palava City",
+    landmarks: [
+      "Metro Junction Mall Kalyan",
+      "Khadakpada Circle",
+      "Lodha Palava City Dombivli",
+      "Dombivli Station",
+    ],
+    intro:
+      "Covering Kalyan West (Khadakpada), Kalyan East, Dombivli, and Lodha Palava City, Vape Shop Mumbai brings 100% authentic factory-sealed vapes straight to your doorstep.",
+    faqs: [
+      {
+        q: "Do you deliver to Khadakpada Kalyan and Palava City Dombivli?",
+        a: "Yes, our MMR express couriers cover Kalyan, Dombivli, and Palava City.",
+      },
+    ],
+  },
+  {
+    slug: "thane-east-kalwa-mumbai",
+    name: "Thane East & Kalwa, MMR",
+    title: "Vape Shop in Thane East & Kalwa | 35 Min Free Delivery",
+    h1: "Vape Shop in Thane East, Kopri & Kalwa – Express Delivery",
+    metaDescription:
+      "Order genuine disposable vapes & IQOS TEREA in Thane East, Kopri & Kalwa. 35-45 min free express delivery with Instant UPI.",
+    keywords: [
+      "vape shop in thane east",
+      "vape delivery kalwa thane",
+      "vape shop kopri thane east",
+      "buy vape thane east",
+    ],
+    deliveryTime: "35-45 Mins",
+    subtext: "Thane East, Kopri, Eastern Express Highway & Kalwa",
+    landmarks: [
+      "Thane East Station",
+      "Kopri Bridge",
+      "Kalwa Naka",
+      "Eastern Express Highway",
+    ],
+    intro:
+      "Serving Thane East, Kopri, and Kalwa with rapid 35 to 45-minute delivery of 100% authentic ELFBAR, IGET, and IQOS devices in plain discreet packaging.",
+    faqs: [
+      {
+        q: "How fast is delivery in Thane East and Kalwa?",
+        a: "Orders reach Thane East, Kopri, and Kalwa within 35 to 45 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "pali-hill-carter-road-mumbai",
+    name: "Pali Hill & Carter Road, Bandra",
+    title: "Vape Shop in Pali Hill & Carter Road Bandra | 15 Min Delivery",
+    h1: "Vape Shop in Pali Hill & Carter Road Bandra – 15 Min Delivery",
+    metaDescription:
+      "Fastest 15-20 min vape delivery in Pali Hill, Carter Road & Chapel Road Bandra West. 100% genuine ELFBAR, IGET & IQOS TEREA.",
+    keywords: [
+      "vape shop in pali hill bandra",
+      "vape delivery carter road bandra",
+      "vape shop chapel road bandra",
+      "buy vape pali hill mumbai",
+    ],
+    deliveryTime: "15-20 Mins",
+    subtext: "Pali Hill, Carter Road Promenade & Chapel Road",
+    landmarks: [
+      "Carter Road Promenade",
+      "Pali Hill Market",
+      "Pali Naka",
+      "Chapel Road Bandra",
+    ],
+    intro:
+      "Right in the heart of our Bandra West hub, Pali Hill and Carter Road enjoy lightning-fast 15 to 20-minute doorstep delivery of factory-sealed vapes and IQOS TEREA cartons.",
+    faqs: [
+      {
+        q: "How fast is delivery to Pali Hill and Carter Road?",
+        a: "Since our hub is right in Bandra West, delivery to Pali Hill and Carter Road takes just 15 to 20 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "seven-bungalows-four-bungalows-mumbai",
+    name: "Seven Bungalows & Four Bungalows",
+    title: "Vape Shop in Seven Bungalows & Four Bungalows Andheri West",
+    h1: "Vape Shop in Seven Bungalows & Four Bungalows – 25 Min Delivery",
+    metaDescription:
+      "Buy genuine disposable vapes in Seven Bungalows, Four Bungalows & DN Nagar Andheri West. 25-min free express delivery.",
+    keywords: [
+      "vape shop seven bungalows andheri",
+      "vape shop four bungalows mumbai",
+      "vape delivery dn nagar andheri west",
+      "buy vape jp road andheri",
+    ],
+    deliveryTime: "20-30 Mins",
+    subtext: "Seven Bungalows, Four Bungalows, JP Road & DN Nagar",
+    landmarks: [
+      "Seven Bungalows Bus Depot",
+      "Four Bungalows Market",
+      "DN Nagar Metro",
+      "Kokilaben Hospital Belt",
+    ],
+    intro:
+      "Covering Seven Bungalows, Four Bungalows, JP Road, and DN Nagar in Andheri West, we deliver 100% authentic vapes and nic salts in 20 to 30 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver to Seven Bungalows and Four Bungalows?",
+        a: "Yes, our Andheri West riders deliver in 20 to 30 minutes across JP Road and DN Nagar.",
+      },
+    ],
+  },
+  {
+    slug: "chakala-jb-nagar-mumbai",
+    name: "Chakala & JB Nagar, Andheri East",
+    title: "Vape Shop in Chakala & JB Nagar Andheri East | 25 Min Delivery",
+    h1: "Vape Shop in Chakala & JB Nagar Andheri East – Delivery",
+    metaDescription:
+      "Order original vapes in Chakala, JB Nagar & Western Express Highway Andheri East. Free 25-35 min delivery with Instant UPI.",
+    keywords: [
+      "vape shop in chakala andheri east",
+      "vape shop jb nagar mumbai",
+      "vape delivery western express highway",
+      "buy vape chakala metro",
+    ],
+    deliveryTime: "25-35 Mins",
+    subtext: "Chakala Metro, JB Nagar, Sahar Road & WEH",
+    landmarks: [
+      "Chakala (J.B. Nagar) Metro",
+      "Courtyard by Marriott Andheri",
+      "Sahar Cargo Road",
+      "Solitaire Corporate Park",
+    ],
+    intro:
+      "Serving corporate hubs, hotels, and residences in Chakala and JB Nagar (Andheri East), Vape Shop Mumbai delivers sealed authentic devices in 25 to 35 minutes.",
+    faqs: [
+      {
+        q: "How fast is delivery near Chakala Metro and Sahar Road?",
+        a: "Orders reach Chakala, JB Nagar, and Sahar Road within 25 to 35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "girgaon-charni-road-mumbai",
+    name: "Girgaon, Charni Road & Chowpatty",
+    title: "Vape Shop in Girgaon & Charni Road Mumbai | 30 Min Delivery",
+    h1: "Vape Shop in Girgaon, Charni Road & Chowpatty – Delivery",
+    metaDescription:
+      "Buy authentic disposable vapes & pod kits in Girgaon, Charni Road, Opera House & Chowpatty South Mumbai. 30-min free delivery.",
+    keywords: [
+      "vape shop in girgaon mumbai",
+      "vape shop charni road mumbai",
+      "vape delivery girgaon chowpatty",
+      "vape near opera house mumbai",
+    ],
+    deliveryTime: "30-35 Mins",
+    subtext: "Girgaon Chowpatty, Charni Road, Opera House & Walkeshwar",
+    landmarks: [
+      "Girgaon Chowpatty",
+      "Charni Road Station",
+      "Royal Opera House",
+      "Saifee Hospital Belt",
+    ],
+    intro:
+      "Covering Girgaon, Charni Road, Opera House, and Chowpatty, we deliver 100% genuine ELFBAR, IGET, Geek Bar, and IQOS TEREA sticks in 30 to 35 minutes.",
+    faqs: [
+      {
+        q: "Do you deliver near Girgaon Chowpatty and Charni Road?",
+        a: "Yes, our South Mumbai riders deliver across Girgaon and Charni Road in 30–35 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "ulwe-dronagiri-navi-mumbai",
+    name: "Ulwe & Bamandongri, Navi Mumbai",
+    title: "Vape Shop in Ulwe Navi Mumbai | Fast Doorstep Delivery",
+    h1: "Vape Shop in Ulwe & Bamandongri Navi Mumbai – Delivery",
+    metaDescription:
+      "Order genuine disposable vapes & pod kits in Ulwe Sector 9, 17, 19 & Bamandongri Navi Mumbai. Fast discreet delivery with Instant UPI.",
+    keywords: [
+      "vape shop in ulwe navi mumbai",
+      "vape delivery ulwe sector 19",
+      "vape shop bamandongri ulwe",
+      "buy vape online ulwe",
+    ],
+    deliveryTime: "40-50 Mins",
+    subtext: "Ulwe Sectors 1–25, Bamandongri & Kharkopar",
+    landmarks: [
+      "Bamandongri Station",
+      "Kharkopar Station",
+      "Ulwe Sector 19",
+      "Atal Setu (MTHL) Ulwe Exit",
+    ],
+    intro:
+      "Connected rapidly via Atal Setu (MTHL) and Navi Mumbai hubs, Ulwe and Bamandongri receive 100% factory-sealed authentic vapes and nic salts right to your society gate.",
+    faqs: [
+      {
+        q: "Do you deliver to Ulwe Sectors and Bamandongri?",
+        a: "Yes, we deliver across all Ulwe sectors in 40 to 50 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "sanpada-turbhe-navi-mumbai",
+    name: "Sanpada & Turbhe, Navi Mumbai",
+    title: "Vape Shop in Sanpada & Turbhe Navi Mumbai | 35 Min Delivery",
+    h1: "Vape Shop in Sanpada, Turbhe & Juinagar – Express Delivery",
+    metaDescription:
+      "Buy 100% genuine vapes in Sanpada, Turbhe & Juinagar Navi Mumbai. Free 35-45 min delivery with scratch QR verification.",
+    keywords: [
+      "vape shop in sanpada navi mumbai",
+      "vape shop turbhe navi mumbai",
+      "vape delivery juinagar",
+      "buy vape sanpada",
+    ],
+    deliveryTime: "35-45 Mins",
+    subtext: "Sanpada Sector 1–14, Palm Beach, Turbhe & Juinagar",
+    landmarks: [
+      "Sanpada Station",
+      "Turbhe MIDC",
+      "Juinagar Station",
+      "Palm Beach Galleria Belt",
+    ],
+    intro:
+      "Serving Sanpada, Turbhe, and Juinagar alongside our Vashi hub, Vape Shop Mumbai delivers authentic ELFBAR, IGET, and IQOS products in 35 to 45 minutes.",
+    faqs: [
+      {
+        q: "How fast is delivery in Sanpada and Turbhe?",
+        a: "Delivery to Sanpada, Turbhe, and Juinagar takes 35 to 45 minutes.",
+      },
+    ],
+  },
+  {
+    slug: "govandi-mankhurd-mumbai",
+    name: "Govandi, Deonar & Trombay",
+    title: "Vape Shop in Govandi & Deonar Mumbai | 35 Min Delivery",
+    h1: "Vape Shop in Govandi, Deonar & Mankhurd – Express Delivery",
+    metaDescription:
+      "Order authentic disposable vapes & pod kits in Govandi, Deonar, Anushakti Nagar & Mankhurd Mumbai. Free 35-min delivery.",
+    keywords: [
+      "vape shop in govandi mumbai",
+      "vape shop deonar mumbai",
+      "vape delivery mankhurd",
+      "buy vape anushakti nagar",
+    ],
+    deliveryTime: "35-40 Mins",
+    subtext: "Deonar, Govandi, Anushakti Nagar & Eastern Freeway",
+    landmarks: [
+      "Deonar Telecom Factory",
+      "Govandi Station",
+      "Anushakti Nagar",
+      "Mankhurd Link Road",
+    ],
+    intro:
+      "Adjacent to Chembur, Deonar, Govandi, and Anushakti Nagar receive fast 35 to 40-minute delivery of 100% genuine factory-sealed vapes from Vape Shop Mumbai.",
+    faqs: [
+      {
+        q: "Do you deliver to Deonar and Anushakti Nagar?",
+        a: "Yes, our Harbour Line riders deliver to Deonar, Govandi, and Anushakti Nagar in 35–40 minutes.",
+      },
+    ],
+  },
 ];
 
 export function getLocationBySlug(slug) {

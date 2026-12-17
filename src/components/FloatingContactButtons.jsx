@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 
 export default function FloatingContactButtons() {
   const [hoveredBtn, setHoveredBtn] = useState(false);
+  const { whatsappNumber } = useSiteContact();
 
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20with%2030-45%20min%20free%20express%20delivery.`;
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20with%2030-45%20min%20free%20express%20delivery.`;
 
   return (
     <aside
@@ -26,6 +27,8 @@ export default function FloatingContactButtons() {
 
         <a
           href={whatsappUrl}
+          data-whatsapp-link
+          data-whatsapp-text="Hi Vape Shop Mumbai, I want to order vapes with 30-45 min free express delivery."
           target="_blank"
           rel="noopener noreferrer"
           onMouseEnter={() => setHoveredBtn(true)}

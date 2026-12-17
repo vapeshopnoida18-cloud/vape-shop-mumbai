@@ -17,7 +17,7 @@ import {
   FiArrowRight,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 
 const sectorsList = [
   { name: "Bandra West & Khar", subtext: "Central Hub", time: "20-30 mins", badge: "Direct Hub" },
@@ -73,8 +73,9 @@ const topKeywords = [
 ];
 
 export default function ContactClient() {
+  const { whatsappNumber, displayPhone } = useSiteContact();
   const [openFaq, setOpenFaq] = useState(null);
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20with%20express%20delivery.`;
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20with%20express%20delivery.`;
 
   return (
     <div className="bg-[#f8fafc] text-gray-900 min-h-screen py-6 sm:py-10">
@@ -142,7 +143,7 @@ export default function ContactClient() {
                 className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-3 px-4 rounded-xl shadow-xs transition-transform active:scale-98 cursor-pointer"
               >
                 <FaWhatsapp className="w-4 h-4" />
-                <span>Chat on WhatsApp (+91 95466 94590)</span>
+                <span>Chat on WhatsApp (<span data-phone>{displayPhone}</span>)</span>
               </a>
               <div className="text-[11px] text-gray-400 text-center mt-2 font-medium">
                 ⚡ Express 30-45 mins Delivery Across Mumbai
@@ -179,7 +180,7 @@ export default function ContactClient() {
                 className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-3 px-4 rounded-xl shadow-xs transition-transform active:scale-98 cursor-pointer"
               >
                 <FaWhatsapp className="w-4 h-4" />
-                <span>Chat on WhatsApp: +91 95466 94590</span>
+                <span>Chat on WhatsApp: <span data-phone>{displayPhone}</span></span>
               </a>
               <div className="text-[11px] text-gray-400 text-center mt-2 font-medium">
                 💬 Active 24/7 on WhatsApp

@@ -4,7 +4,8 @@ import { useState, useMemo, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { products, WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { products, getProductUrl } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
 import {
@@ -37,6 +38,7 @@ const sortOptions = [
 ];
 
 export default function ProductsCatalogClient() {
+  const { whatsappNumber, displayPhone } = useSiteContact();
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
   const searchParams = useSearchParams();
@@ -521,7 +523,7 @@ export default function ProductsCatalogClient() {
                 Show All {products.length} Products
               </button>
               <a
-                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
                   `Hi Vape Shop Mumbai, do you have ${searchQuery || selectedBrand} in stock for express delivery?`
                 )}`}
                 target="_blank"
@@ -529,7 +531,7 @@ export default function ProductsCatalogClient() {
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-600 text-white text-xs font-bold rounded-xl hover:bg-emerald-700 shadow-xs cursor-pointer"
               >
                 <FaWhatsapp className="w-4 h-4" />
-                <span>Inquire on WhatsApp (+91 95466 94590)</span>
+                <span>Inquire on WhatsApp (<span data-phone>{displayPhone}</span>)</span>
               </a>
             </div>
 
@@ -611,7 +613,7 @@ export default function ProductsCatalogClient() {
     const qty = quantities[product.id] || 1;
     const isFavorited = isInWishlist(product.id);
     const isAdded = addedEffect[product.id];
-    const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+    const directWhatsAppUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
       `Hi *Vape Shop Mumbai*, I want to order:\n\n*Product:* ${product.name}\n*Price:* ₹${product.price.toLocaleString("en-IN")}\n*Quantity:* ${qty}\n🔗 *Product Link:* ${getProductUrl(product.slug)}\n\nPlease confirm fast 30-45 mins express delivery in Mumbai.`
     )}`;
 

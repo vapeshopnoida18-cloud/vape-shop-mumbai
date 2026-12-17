@@ -68,7 +68,7 @@ export default async function LocationPage({ params }) {
   // Structured Data: LocalBusiness
   const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "Store",
+    "@type": "LocalBusiness",
     name: `Vape Shop Mumbai – ${location.name}`,
     image: "https://vapeshopsinmumbai.com/herobanner/banner1.png",
     url: pageUrl,
@@ -78,18 +78,18 @@ export default async function LocationPage({ params }) {
     paymentAccepted:
       "Instant UPI, Google Pay, PhonePe, Paytm, QR Code Online Payment",
     description: location.metaDescription,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Linking Road & Hill Road Hub, Bandra West",
-      addressLocality: "Mumbai",
-      addressRegion: "Maharashtra",
-      postalCode: "400050",
-      addressCountry: "IN",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: "19.0596",
-      longitude: "72.8295",
+    areaServed: [
+      {
+        "@type": "Place",
+        name: location.name,
+      },
+      ...(location.landmarks || []).map((landmark) => ({
+        "@type": "Place",
+        name: `${landmark}, Mumbai`,
+      })),
+    ],
+    parentOrganization: {
+      "@id": "https://vapeshopsinmumbai.com/#store",
     },
     openingHoursSpecification: [
       {
@@ -107,10 +107,6 @@ export default async function LocationPage({ params }) {
         closes: "23:59",
       },
     ],
-    areaServed: {
-      "@type": "Place",
-      name: location.name,
-    },
     hasMerchantReturnPolicy: {
       "@type": "MerchantReturnPolicy",
       applicableCountry: "IN",

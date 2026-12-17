@@ -1,11 +1,13 @@
 "use client";
 
 import { createContext, useContext, useState, useEffect } from "react";
-import { WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { getProductUrl } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 
 const CartContext = createContext(null);
 
 export function CartProvider({ children }) {
+  const { whatsappNumber } = useSiteContact();
   const [cart, setCart] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -102,7 +104,7 @@ export function CartProvider({ children }) {
   // Format WhatsApp checkout link
   const getWhatsAppOrderUrl = () => {
     if (cart.length === 0) {
-      return `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
+      return `https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
     }
 
     let itemsText = cart
@@ -114,7 +116,7 @@ export function CartProvider({ children }) {
 
     const message = `Hi *Vape Shop Mumbai*, I would like to place an order:\n\n📦 *ORDER ITEMS:*\n${itemsText}\n\n💰 *Total Amount:* ₹${cartTotal.toLocaleString("en-IN")}\n🚚 *Delivery:* FREE 30-45 Mins Express in Mumbai & MMR\n💳 *Payment:* Instant UPI (Google Pay / PhonePe / Paytm)\n\nPlease confirm my delivery address in Mumbai.`;
 
-    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
   };
 
   return (

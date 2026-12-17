@@ -1,8 +1,10 @@
 import "./globals.css";
+import Script from "next/script";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CartDrawer from "@/components/CartDrawer";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
+import { SiteContactProvider } from "@/context/SiteContactContext";
 import { CartProvider } from "@/context/CartContext";
 import { WishlistProvider } from "@/context/WishlistContext";
 
@@ -191,7 +193,19 @@ const globalSchema = {
         "Vashi Navi Mumbai",
         "CBD Belapur",
         "Kharghar",
+        "Nerul",
+        "Airoli",
+        "Panvel",
         "Thane",
+        "Mira Road",
+        "Vile Parle",
+        "Lokhandwala",
+        "Prabhadevi",
+        "Matunga",
+        "Wadala",
+        "Vikhroli",
+        "Bhandup",
+        "Kurla",
         "Mumbai Metropolitan Region",
       ],
       aggregateRating: {
@@ -237,15 +251,22 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="min-h-full flex flex-col bg-white text-gray-900 font-sans selection:bg-[#000b42] selection:text-white">
-        <CartProvider>
-          <WishlistProvider>
-            <Navbar />
-            <CartDrawer />
-            <FloatingContactButtons />
-            <main className="flex-1">{children}</main>
-            <Footer />
-          </WishlistProvider>
-        </CartProvider>
+        <SiteContactProvider>
+          <CartProvider>
+            <WishlistProvider>
+              <Navbar />
+              <CartDrawer />
+              <FloatingContactButtons />
+              <main className="flex-1">{children}</main>
+              <Footer />
+            </WishlistProvider>
+          </CartProvider>
+        </SiteContactProvider>
+        <Script
+          src="https://analog-mediumvioletred-starling-21.hostingersite.com/embed.js"
+          data-site="vape-shop-mumbai"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

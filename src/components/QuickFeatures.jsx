@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import {
   FiShoppingBag,
@@ -6,10 +8,11 @@ import {
   FiTrendingUp,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
+import { useSiteContact } from "@/context/SiteContactContext";
 
 export default function QuickFeatures() {
-  const displayPhone = "+91 95466 94590";
-  const whatsappUrl = `https://wa.me/919546694590?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
+  const { whatsappNumber, displayPhone } = useSiteContact();
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
 
   const features = [
     {

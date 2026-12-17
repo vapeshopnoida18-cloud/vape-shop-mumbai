@@ -3,7 +3,8 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { products, WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { products, getProductUrl } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
 import {
@@ -19,6 +20,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function FeaturedProducts() {
+  const { whatsappNumber } = useSiteContact();
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
   const [quantities, setQuantities] = useState({});
@@ -74,7 +76,7 @@ export default function FeaturedProducts() {
           const qty = quantities[product.id] || 1;
           const isFavorited = isInWishlist(product.id);
           const isAdded = addedEffect[product.id];
-          const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+          const directWhatsAppUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
             `Hi *Vape Shop Mumbai*, I want to order:\n\n*Product:* ${product.name}\n*Price:* ₹${product.price.toLocaleString("en-IN")}\n*Quantity:* ${qty}\n🔗 *Product Link:* ${getProductUrl(product.slug)}\n\nPlease confirm fast 30-45 mins express delivery in Mumbai.`
           )}`;
 

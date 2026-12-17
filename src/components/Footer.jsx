@@ -279,11 +279,13 @@ export default function Footer() {
                 <FaWhatsapp className="w-4 h-4 text-emerald-400 shrink-0" />
                 <a
                   href={whatsappUrl}
+                  data-whatsapp-link
+                  data-whatsapp-text="Hi, I want to order"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-300 hover:text-emerald-400 font-semibold transition-colors"
                 >
-                  +91 95466 94590 (WhatsApp Support)
+                  <span data-phone>+91 95466 94590</span> (WhatsApp Support)
                 </a>
               </div>
             </div>
