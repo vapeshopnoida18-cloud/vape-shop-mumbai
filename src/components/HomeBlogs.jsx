@@ -3,12 +3,9 @@ import Image from "next/image";
 import { FiClock, FiArrowRight, FiBookOpen, FiShield, FiTag } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { blogs } from "@/data/blogs";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 
 export default function HomeBlogs() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Hi Vape Shop Mumbai, I read your vape buyer guide and have a question about flavors and express delivery."
-  )}`;
 
   return (
     <section
@@ -119,15 +116,13 @@ export default function HomeBlogs() {
             </span>
           </div>
 
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <WhatsAppLink
+            message="Hi Vape Shop Mumbai, I read your vape buyer guide and have a question about flavors and express delivery."
             className="inline-flex items-center gap-2 text-xs font-semibold text-white bg-gradient-to-r from-[#000b42] via-[#00105c] to-[#000b42] hover:from-[#00072e] hover:to-[#00072e] px-4 py-2 rounded-xl transition-all shadow-xs cursor-pointer border border-[#000b42]/30"
           >
             <FaWhatsapp className="w-3.5 h-3.5 text-emerald-400" />
             <span>Ask Our Mumbai Experts on WhatsApp</span>
-          </a>
+          </WhatsAppLink>
         </div>
       </div>
     </section>

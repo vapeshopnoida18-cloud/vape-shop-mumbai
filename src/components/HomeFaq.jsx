@@ -3,9 +3,10 @@
 import { useState } from "react";
 import { FiChevronDown, FiHelpCircle, FiCheckCircle } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 
 export default function HomeFaq() {
+  const { whatsappNumber, displayPhone } = useSiteContact();
   const [openIndex, setOpenIndex] = useState(0); // First item open by default
 
   const faqs = [
@@ -43,7 +44,7 @@ export default function HomeFaq() {
     },
     {
       q: "How can I contact Vape Shop Mumbai helpline?",
-      a: "You can reach Vape Shop Mumbai directly via WhatsApp or phone call at +91 95466 94590 for quick menu inquiries, stock availability, and instant 30-45 min free express delivery.",
+      a: `You can reach Vape Shop Mumbai directly via WhatsApp or phone call at ${displayPhone} for quick menu inquiries, stock availability, and instant 30-45 min free express delivery.`,
     },
     {
       q: "Is vaping legal in Mumbai and Maharashtra?",
@@ -165,7 +166,7 @@ export default function HomeFaq() {
           </span>
           <span className="hidden sm:inline text-gray-300">•</span>
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20have%20a%20question%20about%20delivery%20in%20my%20area.`}
+            href={`https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20have%20a%20question%20about%20delivery%20in%20my%20area.`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-[#000b42] font-semibold hover:underline"

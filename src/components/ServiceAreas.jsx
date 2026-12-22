@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { FiMapPin, FiClock, FiCheckCircle, FiArrowRight } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { locations } from "@/data/locations";
 
 export default function ServiceAreas() {
@@ -74,15 +74,13 @@ export default function ServiceAreas() {
             <span>100% Free Shipping &amp; Instant UPI Online Payment</span>
           </span>
           <span className="hidden sm:inline text-gray-300">•</span>
-          <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20what%20is%20the%20delivery%20time%20to%20my%20area%3F`}
-            target="_blank"
-            rel="noopener noreferrer"
+          <WhatsAppLink
+            message="Hi Vape Shop Mumbai, what is the delivery time to my area?"
             className="inline-flex items-center gap-1.5 text-[#000b42] font-semibold hover:underline"
           >
             <FaWhatsapp className="w-3.5 h-3.5 text-emerald-600" />
             <span>Check My Area Delivery Time</span>
-          </a>
+          </WhatsAppLink>
         </div>
       </div>
     </section>

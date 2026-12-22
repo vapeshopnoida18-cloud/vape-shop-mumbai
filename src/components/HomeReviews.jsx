@@ -3,9 +3,10 @@
 import { useState } from "react";
 import { FiStar, FiCheckCircle, FiMapPin, FiClock, FiAward, FiShield, FiTrendingUp } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 
 export default function HomeReviews() {
+  const { whatsappNumber } = useSiteContact();
   const [activeFilter, setActiveFilter] = useState("all");
 
   const reviews = [
@@ -279,7 +280,7 @@ export default function HomeReviews() {
           </div>
 
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20share%20my%20review%20and%20feedback.`}
+            href={`https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20share%20my%20review%20and%20feedback.`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-gradient-to-r from-[#000b42] via-[#00105c] to-[#000b42] hover:from-[#00072e] hover:to-[#00072e] px-4 py-2 rounded-xl shadow-xs transition-all cursor-pointer border border-[#000b42]/30"

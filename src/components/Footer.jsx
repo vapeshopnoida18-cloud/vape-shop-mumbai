@@ -12,10 +12,9 @@ import {
   FiChevronRight,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { WhatsAppLink, PhoneText } from "@/components/WhatsAppLink";
 
 export default function Footer() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20with%20express%20delivery.`;
 
   const topValuePillars = [
     {
@@ -277,16 +276,12 @@ export default function Footer() {
               {/* WhatsApp Support */}
               <div className="flex items-center gap-2.5">
                 <FaWhatsapp className="w-4 h-4 text-emerald-400 shrink-0" />
-                <a
-                  href={whatsappUrl}
-                  data-whatsapp-link
-                  data-whatsapp-text="Hi, I want to order"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <WhatsAppLink
+                  message="Hi Vape Shop Mumbai, I want to order vapes with express delivery."
                   className="text-slate-300 hover:text-emerald-400 font-semibold transition-colors"
                 >
-                  <span data-phone>+91 95466 94590</span> (WhatsApp Support)
-                </a>
+                  <PhoneText /> (WhatsApp Support)
+                </WhatsAppLink>
               </div>
             </div>
           </div>

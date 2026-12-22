@@ -43,9 +43,11 @@ export function SiteContactProvider({ children }) {
         if (!active || !payload) return;
         const src = payload.data || payload.site || payload;
         const rawNumber =
+          src.whatsappDigits ||
           src.whatsapp ||
           src.whatsappNumber ||
           src.phone ||
+          src.tel ||
           src.phoneNumber ||
           src.mobile ||
           src.number;

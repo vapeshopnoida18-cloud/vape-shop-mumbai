@@ -4,9 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { FiCheckCircle, FiShield, FiSmartphone, FiTruck, FiCreditCard } from "react-icons/fi";
 import { FaWhatsapp, FaQrcode } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 
 export default function VideoShowcase() {
+  const { whatsappNumber } = useSiteContact();
   const steps = [
     {
       num: "01",
@@ -125,7 +126,7 @@ export default function VideoShowcase() {
             {/* Direct WhatsApp Order CTA Button */}
             <div className="pt-2">
               <a
-                href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20100%25%20genuine%20vapes%20with%20scratch%20QR%20code%20and%20free%20express%20delivery.`}
+                href={`https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20100%25%20genuine%20vapes%20with%20scratch%20QR%20code%20and%20free%20express%20delivery.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 bg-[#000b42] hover:bg-[#00072e] text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl transition-all shadow-sm hover:shadow active:scale-98 cursor-pointer text-center"

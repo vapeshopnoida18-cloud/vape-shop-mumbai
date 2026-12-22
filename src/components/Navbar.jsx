@@ -14,11 +14,13 @@ import {
   FiExternalLink,
 } from "react-icons/fi";
 import { FaWhatsapp, FaMotorcycle, FaCheckCircle, FaCreditCard, FaTrophy, FaBoxOpen, FaBolt, FaTag } from "react-icons/fa";
-import { products, WHATSAPP_NUMBER } from "@/data/products";
+import { products } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
 
 export default function Navbar() {
+  const { whatsappNumber } = useSiteContact();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const [isDesktopOpen, setIsDesktopOpen] = useState(false);
@@ -111,7 +113,7 @@ export default function Navbar() {
     setSearchQuery("");
   };
 
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
 
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.03)]">
@@ -331,7 +333,7 @@ export default function Navbar() {
                       No vapes found matching &quot;{searchQuery}&quot;
                     </p>
                     <a
-                      href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                      href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
                         `Hi Vape Shop Mumbai, do you have ${searchQuery} in stock?`
                       )}`}
                       target="_blank"

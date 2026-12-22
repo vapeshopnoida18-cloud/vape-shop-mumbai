@@ -1,10 +1,9 @@
 import Link from "next/link";
 import { FiShield, FiClock, FiPackage, FiCreditCard, FiArrowUpRight, FiCheckCircle, FiAward, FiMapPin } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER } from "@/data/products";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 
 export default function SeoIntro() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Vape%20Shop%20Mumbai%2C%20I%20want%20to%20order%20vapes%20in%20Mumbai.`;
 
   const trendingCategories = [
     { name: "Disposable Vapes", count: "5000+ Puffs", href: "/category/disposable-vapes" },
@@ -129,15 +128,13 @@ export default function SeoIntro() {
 
             {/* Action CTA Bar */}
             <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3.5">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <WhatsAppLink
+                message="Hi Vape Shop Mumbai, I want to order vapes in Mumbai."
                 className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#000b42] via-[#00105c] to-[#000b42] hover:from-[#00072e] hover:to-[#00072e] text-white text-xs sm:text-sm font-semibold px-6 py-3 rounded-xl shadow-[0_4px_16px_rgba(0,11,66,0.25)] hover:shadow-[0_6px_22px_rgba(0,11,66,0.35)] transition-all duration-200 active:scale-95 cursor-pointer text-center"
               >
                 <FaWhatsapp className="w-4 h-4 text-emerald-400 shrink-0" />
                 <span>Order on WhatsApp (Fastest)</span>
-              </a>
+              </WhatsAppLink>
               <Link
                 href="/products"
                 className="inline-flex items-center justify-center gap-1.5 bg-slate-50 hover:bg-white border border-slate-200/90 hover:border-[#000b42] text-slate-800 hover:text-[#000b42] text-xs sm:text-sm font-semibold px-5 py-3 rounded-xl transition-all duration-200 cursor-pointer text-center"

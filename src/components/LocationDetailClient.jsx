@@ -16,11 +16,13 @@ import {
   FiPhoneCall,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
-import { products, WHATSAPP_NUMBER, getProductUrl } from "@/data/products";
+import { products, getProductUrl } from "@/data/products";
+import { useSiteContact } from "@/context/SiteContactContext";
 import { useCart } from "@/context/CartContext";
 import { locations } from "@/data/locations";
 
 export default function LocationDetailClient({ location }) {
+  const { whatsappNumber } = useSiteContact();
   const { addToCart } = useCart();
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
@@ -28,7 +30,7 @@ export default function LocationDetailClient({ location }) {
     setOpenFaqIndex(openFaqIndex === idx ? null : idx);
   };
 
-  const whatsappLocationUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+  const whatsappLocationUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
     `Hi *Vape Shop Mumbai*, I need express vape delivery in *${location.name}*. Please share available models and delivery time.`
   )}`;
 
@@ -170,7 +172,7 @@ export default function LocationDetailClient({ location }) {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-5">
           {products.slice(0, 8).map((product) => {
             const productUrl = getProductUrl(product.slug);
-            const directWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+            const directWhatsAppUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
               `Hi *Vape Shop Mumbai*, I want to order *${product.name}* (₹${product.price}) for delivery in *${location.name}*. Please confirm delivery.`
             )}`;
 

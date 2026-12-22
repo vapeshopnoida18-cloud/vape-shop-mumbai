@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { products, WHATSAPP_NUMBER } from "@/data/products";
+import { products } from "@/data/products";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { FiChevronRight, FiShield, FiClock, FiStar } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 
@@ -163,9 +164,7 @@ export default async function CategoryPage({ params }) {
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-5">
           {items.map((product) => {
-            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-              `Hi Vape Shop Mumbai, I want to order ${product.name} (₹${product.price.toLocaleString("en-IN")}).`
-            )}`;
+            const waMessage = `Hi Vape Shop Mumbai, I want to order ${product.name} (₹${product.price.toLocaleString("en-IN")}).`;
             return (
               <article
                 key={product.id}
@@ -216,15 +215,13 @@ export default async function CategoryPage({ params }) {
                       >
                         View
                       </Link>
-                      <a
-                        href={waUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                      <WhatsAppLink
+                        message={waMessage}
                         className="inline-flex items-center justify-center gap-1 py-2 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors"
                       >
                         <FaWhatsapp className="w-3.5 h-3.5" />
                         <span>Order</span>
-                      </a>
+                      </WhatsAppLink>
                     </div>
                   </div>
                 </div>
