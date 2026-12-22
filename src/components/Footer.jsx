@@ -171,15 +171,13 @@ export default function Footer() {
 
             {/* Direct Action Quick Buttons */}
             <div className="flex flex-wrap items-center gap-2.5 pt-2">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <WhatsAppLink
+                message="Hi Vape Shop Mumbai, I want to order vapes with express delivery."
                 className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-500 hover:to-emerald-600 text-white text-xs font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 cursor-pointer shadow-md hover:shadow-emerald-500/25 active:scale-95"
               >
                 <FaWhatsapp className="w-4 h-4 text-white" />
                 <span>Chat on WhatsApp</span>
-              </a>
+              </WhatsAppLink>
             </div>
           </div>
 
@@ -337,15 +335,13 @@ export default function Footer() {
           </div>
 
           <div>
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+            <WhatsAppLink
+              message="Hi Vape Shop Mumbai, I want to order vapes with express delivery."
               className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-500 hover:to-emerald-600 text-white font-semibold px-4 py-2 rounded-xl shadow-lg transition-transform active:scale-95 cursor-pointer text-xs"
             >
               <FaWhatsapp className="w-3.5 h-3.5 text-white" />
               <span>Ask on WhatsApp</span>
-            </a>
+            </WhatsAppLink>
           </div>
         </div>
       </div>
